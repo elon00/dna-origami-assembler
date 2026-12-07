@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dna_origami_assembler_reentrancy_blocked
+#print axioms dna_origami_assembler_underpaid_rejected
+#print axioms dna_origami_assembler_zero_owner_rejected
+#print axioms dna_origami_assembler_mint_preserves_cap
+#print axioms dna_origami_assembler_mint_conserves_supply_diff
+end LeanVerify
